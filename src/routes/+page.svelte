@@ -3,9 +3,18 @@
 
   <div class="hero-section col-start-2 col-end-6 row-start-1 row-end-3 border border-gray-400">
     <div class="header flex justify-between p-4 border-b border-gray-400">
-        <div class="category-container border border-gray-400"></div>
-        <div class="search-bar border border-gray-400"></div>
-        <div class="user-settings border border-gray-400"></div>
+        <div class="category-container border border-gray-400">
+            <p>Music</p>
+            <p>Podcast</p>
+            <p>Live</p>
+        </div>
+        <div class="search-bar border border-gray-400">
+            <input type="text" placeholder="Search..." class="p-1"/>
+        </div>
+        <div class="user-settings border border-gray-400">
+            <p>User</p>
+            <p>Settings</p>
+        </div>
     </div>
   </div>
 
